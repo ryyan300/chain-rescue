@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chain-Rescue | Experts in Crypto Recovery — Legal • Secure • Swift</title>
+  <meta name="description" content="Chain-Rescue helps victims recover lost, stolen, or scammed crypto assets using blockchain forensics and legal recovery. Legal • Secure • Swift." />
+  <meta property="og:title" content="Chain-Rescue | Experts in Crypto Recovery — Legal • Secure • Swift" />
+  <meta property="og:description" content="Recover stolen or lost crypto with Chain-Rescue. Blockchain forensics • Legal recovery • 24/7 support." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com/" />
+  <meta name="theme-color" content="#6a5ad9" />
+  <style>
+    :root {
+      --bg1: #eef2ff;
+      --bg2: #eaf6ff;
+      --primary: #5d3fd3;
+      --accent: #2f6df6;
+      --ink: #0f1226;
+      --muted: #5a6072;
+      --card: #ffffff;
+      --ok: #10b981;
+      --warn: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif; color: var(--ink); }
+    body {
+      background: linear-gradient(140deg, var(--bg1), var(--bg2) 60%);
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 24px; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding: 12px 0; }
+    .brand { display:flex; align-items:center; gap:14px; text-decoration:none; color:inherit; }
+    .logo svg { display:block; width:40px; height:40px; }
+    .brand h1 { font-size: 1.1rem; margin:0; line-height:1.1; font-weight:700; letter-spacing: .2px; }
+    .tagline { font-size:.85rem; color:var(--muted); }
+    .cta-header a { text-decoration:none; background: linear-gradient(90deg, var(--accent), var(--primary)); color:white; padding:10px 16px; border-radius:10px; font-weight:700; box-shadow: 0 8px 24px rgba(93,63,211,.25); display:inline-block; }
+    .hero { display:grid; grid-template-columns: 1.1fr .9fr; gap:28px; align-items:center; padding: 24px 0 8px; }
+    .hero h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); margin:.2rem 0 .6rem; }
+    .hero p.lead { font-size:1.05rem; color:var(--muted); margin:0 0 1.2rem; }
+    .hero .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:4px; }
+    .btn { border:0; border-radius:12px; padding:12px 16px; font-weight:700; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; gap:10px; }
+    .btn-primary { background: linear-gradient(90deg, var(--accent), var(--primary)); color:#fff; box-shadow: 0 12px 28px rgba(47,109,246,.25); }
+    .btn-ghost { background:#fff; color:var(--accent); border:1px solid rgba(47,109,246,.18); }
+    .hero-card { background: var(--card); border-radius: 16px; padding: 18px; box-shadow: 0 10px 30px rgba(15,18,38,.06), 0 1px 0 rgba(15,18,38,.06) inset; }
+    .hero-card .badge { display:inline-flex; align-items:center; gap:8px; padding:8px 10px; border-radius:999px; background:linear-gradient(90deg, #e9edff, #e7f1ff); color:var(--ink); font-weight:700; font-size:.85rem; }
+    .kpis { display:grid; grid-template-columns: repeat(3,1fr); gap:16px; margin-top:12px; }
+    .kpis .kpi { background:#fff; border-radius:14px; padding:14px; box-shadow: 0 6px 22px rgba(15,18,38,.06); }
+    .kpi .label { color: var(--muted); font-size:.85rem; }
+    .kpi .value { font-weight:800; font-size:1.2rem; margin-top:4px; }
+    .section { padding: 36px 0; }
+    .split { display:grid; grid-template-columns: 1fr 1fr; gap:24px; align-items:start; }
+    .card { background:#fff; border-radius:16px; padding:18px; box-shadow: 0 10px 30px rgba(15,18,38,.06); }
+    .card h3 { margin:.2rem 0 .8rem; font-size:1.4rem; }
+    .list {
+      display:grid; gap:10px; margin:0; padding:0; list-style:none;
+    }
+    .list li {
+      display:flex; align-items:flex-start; gap:10px;
+      background: linear-gradient(90deg, #ffffff, #f7f9ff);
+      border: 1px solid rgba(93,63,211,.08);
+      border-radius:12px; padding:10px 12px;
+    }
+    .icon { width:22px; height:22px; flex:0 0 22px; border-radius:6px; background:linear-gradient(120deg, var(--accent), var(--primary)); box-shadow: 0 6px 14px rgba(93,63,211,.25); }
+    .contact-grid { display:grid; grid-template-columns: repeat(3,1fr); gap:12px; }
+    .contact a { text-decoration:none; color:var(--ink); display:flex; gap:10px; align-items:center; background:#fff; border-radius:14px; padding:14px; border:1px solid rgba(93,63,211,.08); box-shadow: 0 6px 22px rgba(15,18,38,.06); }
+    .contact strong { display:block; }
+    footer { padding: 28px 0 40px; color: var(--muted); }
+    footer .grid { display:grid; grid-template-columns: 2fr 1fr; gap:20px; }
+    .small { font-size:.9rem; }
+    @media (max-width: 920px) {
+      .hero { grid-template-columns: 1fr; }
+      .split { grid-template-columns: 1fr; }
+      .kpis { grid-template-columns: 1fr 1fr 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      header { flex-direction: column; align-items:flex-start; gap:8px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Chain-Rescue",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.svg",
+  "description": "Experts in Crypto Recovery \u2014 Legal, Secure, Swift. Blockchain forensics and legal asset recovery services.",
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "areaServed": "Worldwide",
+      "availableLanguage": [
+        "English"
+      ],
+      "email": "chainrescuepersonal@outlook.com"
+    }
+  ],
+  "sameAs": [
+    "https://t.me/chainrescue"
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden="true">
+          <!-- Inline SVG CR emblem -->
+          <svg viewBox="0 0 64 64" role="img" aria-label="Chain-Rescue Logo">
+            <defs>
+              <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2f6df6"/>
+                <stop offset="100%" stop-color="#5d3fd3"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#g)"/>
+            <path d="M38 21h-8a11 11 0 100 22h8" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+            <path d="M26 33h10a8 8 0 010 16h-8" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1>CHAIN-RESCUE</h1>
+          <div class="tagline">Experts in Crypto Recovery — Legal • Secure • Swift</div>
+        </div>
+      </a>
+      <div class="cta-header">
+        <a href="#contact">Start Your Recovery</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h2>Recover Stolen or Lost Crypto — <span style="color:var(--accent)">Fast &amp; Secure</span></h2>
+        <p class="lead">
+          Chain-Rescue specializes in blockchain forensics and legal asset recovery. From hacked wallets to fraudulent transfers,
+          our experts trace transactions, document evidence, and coordinate recovery — with integrity and speed.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/12568709624" target="_blank" rel="noopener">📱 WhatsApp</a>
+          <a class="btn btn-ghost" href="https://t.me/chainrescue" target="_blank" rel="noopener">💬 Telegram</a>
+          <a class="btn btn-ghost" href="mailto:chainrescuepersonal@outlook.com">✉️ Email Us</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="badge">🔍 Blockchain Forensics • Legal Recovery</div>
+        <div class="kpis">
+          <div class="kpi">
+            <div class="label">Response Time</div>
+            <div class="value">Under 24h</div>
+          </div>
+          <div class="kpi">
+            <div class="label">Global Coverage</div>
+            <div class="value">24/7</div>
+          </div>
+          <div class="kpi">
+            <div class="label">Focus</div>
+            <div class="value">Stolen Assets</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split" id="services">
+      <div class="card">
+        <h3>What We Do</h3>
+        <ul class="list">
+          <li><span class="icon" aria-hidden="true"></span><div><strong>Crypto Recovery</strong><br/><span class="small">Tracing stolen coins, hacked wallets, and fraudulent transfers across chains.</span></div></li>
+          <li><span class="icon" aria-hidden="true"></span><div><strong>Blockchain Forensics</strong><br/><span class="small">Evidence-grade analytics, path tracking, clustering, and entity attribution.</span></div></li>
+          <li><span class="icon" aria-hidden="true"></span><div><strong>Legal &amp; Ethical Hacking</strong><br/><span class="small">Compliance-driven recovery workflows with counsel collaboration.</span></div></li>
+          <li><span class="icon" aria-hidden="true"></span><div><strong>Asset Protection</strong><br/><span class="small">Freeze requests, risk alerts, incident reports, and preventative hardening.</span></div></li>
+          <li><span class="icon" aria-hidden="true"></span><div><strong>24/7 Support</strong><br/><span class="small">Rapid intake, triage, and guidance tailored to your case.</span></div></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>About Chain-Rescue</h3>
+        <p class="small">
+          We combine cybersecurity expertise with blockchain analytics to help victims of crypto theft and fraud.
+          Our approach is both empathetic and professional: we document facts, preserve evidence, and coordinate
+          with relevant platforms or counsel to pursue recovery.
+        </p>
+        <p class="small">
+          <strong>Why act quickly?</strong> The sooner we begin, the higher the probability of successful recovery.
+        </p>
+        <div class="actions" style="margin-top:.4rem;">
+          <a class="btn btn-primary" href="#contact">Get Help Now</a>
+          <a class="btn btn-ghost" href="#faq">View FAQs</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="card">
+        <h3>Frequently Asked Questions</h3>
+        <ul class="list">
+          <li><span class="icon" aria-hidden="true"></span><div><strong>Can you guarantee recovery?</strong><br/><span class="small">No — every case is unique. We provide expert tracing, documentation, and recovery pathways in collaboration with platforms or counsel.</span></div></li>
+          <li><span class="icon" aria-hidden="true"></span><div><strong>Which chains do you cover?</strong><br/><span class="small">Bitcoin, Ethereum, and major L1/L2s. We assess other networks during intake.</span></div></li>
+          <li><span class="icon" aria-hidden="true"></span><div><strong>How do we start?</strong><br/><span class="small">Contact us with a short summary and transaction links. We’ll respond within 24 hours.</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="card">
+        <h3>Contact Chain-Rescue</h3>
+        <div class="contact contact-grid">
+          <a href="https://wa.me/12568709624" target="_blank" rel="noopener">
+            <span class="icon" aria-hidden="true"></span>
+            <div><strong>WhatsApp</strong><span class="small">+1 (256) 870-9624</span></div>
+          </a>
+          <a href="https://t.me/chainrescue" target="_blank" rel="noopener">
+            <span class="icon" aria-hidden="true"></span>
+            <div><strong>Telegram</strong><span class="small">@chainrescue</span></div>
+          </a>
+          <a href="mailto:chainrescuepersonal@outlook.com">
+            <span class="icon" aria-hidden="true"></span>
+            <div><strong>Email</strong><span class="small">chainrescuepersonal@outlook.com</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="grid">
+        <div>
+          <strong>Disclaimer</strong>
+          <p class="small">Chain-Rescue provides blockchain investigation and recovery assistance. We do not offer financial or investment advice.</p>
+        </div>
+        <div class="small">
+          © 2025 Chain-Rescue. All rights reserved.
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
